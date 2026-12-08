@@ -36,6 +36,7 @@ return {
         "pyright",
         "gopls",
         "rust_analyzer",
+        "svelte", -- svelte language server
       },
     })
 

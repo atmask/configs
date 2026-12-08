@@ -49,6 +49,7 @@ return {
         "python",
         "rust",
         "terraform",
+        "svelte",
       },
       incremental_selection = {
         enable = true,
