@@ -15,7 +15,7 @@ excluded_apps = []                          # Bundle IDs, e.g. "com.apple.Termin
 passthrough_unbounded_keys = false
 should_exit_after_passthrough = false
 passthrough_unbounded_keys_blacklist = []
-hide_overlay_in_screen_share = false
+hide_overlay_in_screen_share = true
 # exec_shell = "/bin/zsh"                    # Deprecated, removed in v2. Use [general.shell]
 # exec_shell_args = ["-lc"]                  # Deprecated, removed in v2. Use [general.shell]
 
