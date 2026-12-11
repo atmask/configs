@@ -12,6 +12,7 @@ git clone git@github.com:atmask/configs.git
 ln -s ./configs/nvim ~/.config/nvim
 ln -s ./configs/kitty ~/.config/kitty
 ln -s ./configs/starship.toml ~/.config/starship.toml
+mkdir -p ~/.config/neru && ln -s "$PWD/configs/neru/config.toml" ~/.config/neru/config.toml
 ```
 
 ## Starship
@@ -87,3 +88,27 @@ Configs are also included for the kitty terminal emulator
 - `cmd+^+i`: Rename tab
 - `ctrl+^+,`: Move tab left
 - `ctrl+^+.`: Move tab right
+
+## Neru
+
+Keyboard-driven mouse control ([y3owk1n/neru](https://github.com/y3owk1n/neru)). Reload after editing with `neru config reload`.
+
+**Mouse mode** (`cmd+shift+m`)
+
+- `h j k l`: Move cursor (hold to glide)
+- `shift + h j k l`: Jump 100px
+- `s`: Toggle fast mode
+- `spc`: Left click
+- `r`: Right click
+- `m , . /`: Scroll left / down / up / right
+- `d` then `u`: Press and release the left button (drag)
+- `f` / `g`: Switch to hints / grid
+- `esc`: Leave
+
+**Bisect** (`cmd+shift+b`)
+
+- `h j k l`: Cut to the left / bottom / top / right half
+- `e i c n`: Cut to the top-left / top-right / bottom-left / bottom-right quadrant
+- `spc`: Left click
+- `r`: Reset to the full screen
+- `backspace`: Undo the last cut
