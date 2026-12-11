@@ -63,6 +63,7 @@ text = "#E8EEFF"
 "Primary+Shift+B" = "bisect"
 "Primary+Shift+S" = "scroll"
 "Primary+Shift+M" = "mode mouse"
+"Primary+Shift+O" = "action move_monitor"
 
 # Macros
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/configuration.md#macros
@@ -369,6 +370,7 @@ duration_ms = 50
 "Left" = "action move_mouse_relative --dx=-10 --dy=0"
 "Right" = "action move_mouse_relative --dx=10 --dy=0"
 "Space" = ["action left_click", "action reset"]
+"Shift+Space" = ["action right_click", "action reset"]
 "r" = "action reset"
 "Backspace" = "action backspace"
 "Shift+L" = "action left_click"
@@ -595,8 +597,8 @@ enabled = true
 initial_delay_ms = 50
 interval_ms = 50
 accel_enabled = true
-accel_ramp_ms = 1200
-accel_max_multiplier = 4.0
+accel_ramp_ms = 800
+accel_max_multiplier = 8.0
 accel_targets = ["move_mouse_relative"]
 
 # Systray
@@ -628,6 +630,7 @@ indicator = "Mouse"
 "Shift+K" = "action move_mouse_relative --dx=0 --dy=-100"
 "Shift+L" = "action move_mouse_relative --dx=100 --dy=0"
 "Space" = "action left_click"
+"Shift+Space" = "action right_click"
 "r" = "action right_click"
 # m , . / scroll left/down/up/right, laid out like hjkl
 "m" = "action scroll_left"
@@ -654,6 +657,7 @@ indicator = "Mouse (fast)"
 "Shift+K" = "action move_mouse_relative --dx=0 --dy=-100"
 "Shift+L" = "action move_mouse_relative --dx=100 --dy=0"
 "Space" = "action left_click"
+"Shift+Space" = "action right_click"
 "r" = "action right_click"
 "m" = "action scroll_left"
 "," = "action scroll_down"
