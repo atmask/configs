@@ -58,7 +58,6 @@ text = "#E8EEFF"
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/cli.md
 [hotkeys]
 "Primary+Shift+Space" = "hints"
-"Primary+Shift+G" = "grid"
 "Primary+Shift+C" = "recursive_grid"
 "Primary+Shift+B" = "bisect"
 "Primary+Shift+S" = "scroll"
@@ -172,6 +171,8 @@ visible_check_enabled = false
 "Backspace" = "action backspace"
 "Tab" = "action cycle_hint"
 "Shift+Tab" = "action cycle_hint --backward"
+"Space" = "action left_click"
+"Shift+Space" = "action right_click"
 "Shift+L" = "action left_click"
 "Shift+R" = "action right_click"
 "Shift+M" = "action middle_click"
@@ -259,7 +260,7 @@ targets = "words"                           # words, phrases, controls
 # Grid mode
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/configuration.md#grid
 [grid]
-enabled = true
+enabled = false
 capture_scope = "screen"                    # screen, window
 characters = "abcdefghijklmnpqrstuvwxyz"
 sublayer_keys = "abcdefghijklmnpqrstuvwxyz" # First 9 used (empty = infer from characters)
@@ -310,7 +311,9 @@ duration_ms = 50
 [recursive_grid.hotkeys]
 "Escape" = "idle"
 "`" = "toggle-cursor-follow-selection"
-"Space" = "action reset"
+"Space" = ["action left_click", "action reset"]
+"Shift+Space" = ["action right_click", "action reset"]
+"Shift+Backspace" = "action reset"
 "Backspace" = "action backspace"
 "Shift+L" = "action left_click"
 "Shift+R" = "action right_click"
@@ -399,7 +402,7 @@ sub_key_preview_label_char = ""
 # Vim mode
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/configuration.md#vim
 [vim]
-enabled = true
+enabled = false
 capture_scope = "window"                    # window | screen
 
 [vim.ui]
@@ -505,6 +508,8 @@ invert_scroll = false
 "PageUp" = "action page_up"
 "d" = "action page_down"
 "PageDown" = "action page_down"
+"Space" = "action left_click"
+"Shift+Space" = "action right_click"
 "Shift+L" = "action left_click"
 "Shift+R" = "action right_click"
 "Shift+M" = "action middle_click"
@@ -640,7 +645,6 @@ indicator = "Mouse"
 "d" = "action left_click --state down"
 "u" = "action left_click --state up"
 "f" = "hints"
-"g" = "grid"
 "s" = "mode mouse_fast"
 
 # Same as mouse mode with 3x the step; s goes back to normal speed
@@ -666,5 +670,4 @@ indicator = "Mouse (fast)"
 "d" = "action left_click --state down"
 "u" = "action left_click --state up"
 "f" = "hints"
-"g" = "grid"
 "s" = "mode mouse"
