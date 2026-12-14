@@ -8,12 +8,13 @@ To install on a new machine:
 
 ```bash
 git clone git@github.com:atmask/configs.git
-
-ln -s ./configs/nvim ~/.config/nvim
-ln -s ./configs/kitty ~/.config/kitty
-ln -s ./configs/starship.toml ~/.config/starship.toml
-mkdir -p ~/.config/neru && ln -s "$PWD/configs/neru/config.toml" ~/.config/neru/config.toml
+./configs/install.sh      # add -n for a dry run
 ```
+
+`install.sh` symlinks each config into `~/.config` and is safe to re-run. Anything it
+would replace is moved to `~/.config/.configs-backup-<timestamp>/`. When adding a new
+config to the repo, add a `link` line for it in `install.sh`. New herdr-app layouts,
+mods and themes are picked up automatically.
 
 ## Starship
 
