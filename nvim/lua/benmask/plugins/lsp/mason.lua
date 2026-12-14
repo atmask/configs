@@ -36,6 +36,8 @@ return {
         "pyright",
         "gopls",
         "rust_analyzer",
+        "terraformls", -- terraform (.tf, .tfvars)
+        "tflint", -- terraform linter (runs as an lsp)
         "svelte", -- svelte language server
       },
     })

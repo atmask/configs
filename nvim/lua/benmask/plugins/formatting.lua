@@ -20,6 +20,9 @@ return {
 				liquid = { "prettier" },
 				lua = { "stylua" },
 				python = { "isort", "black" },
+				terraform = { "terraform_fmt" },
+				["terraform-vars"] = { "terraform_fmt" },
+				hcl = { "terragrunt_hclfmt" },
 			},
 			format_on_save = {
 				lsp_fallback = true,

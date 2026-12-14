@@ -49,6 +49,7 @@ return {
         "python",
         "rust",
         "terraform",
+        "hcl", -- terragrunt.hcl and other plain hcl files
         "svelte",
       },
       incremental_selection = {
