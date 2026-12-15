@@ -58,7 +58,7 @@ text = "#E8EEFF"
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/cli.md
 [hotkeys]
 "Primary+Shift+Space" = "hints"
-"Primary+Shift+C" = "recursive_grid"
+"Primary+Shift+C" = "__disabled__"
 "Primary+Shift+B" = "bisect"
 "Primary+Shift+S" = "__disabled__"
 "Primary+Shift+M" = "mode mouse"
