@@ -167,6 +167,7 @@ visible_check_enabled = false
 
 [hints.hotkeys]
 "Escape" = "idle"
+"Enter" = ["action left_click", "idle"]
 "/" = "action search_hints"
 "Backspace" = "action backspace"
 "Tab" = "action cycle_hint"
@@ -355,6 +356,7 @@ duration_ms = 50
 
 [bisect.hotkeys]
 "Escape" = "idle"
+"Enter" = ["action left_click", "idle"]
 "`" = "toggle-cursor-follow-selection"
 "h" = "action bisect --direction=left"
 "j" = "action bisect --direction=down"
@@ -623,11 +625,12 @@ max_file_size = 10                          # MB
 max_backups = 5
 max_age = 30                                # days
 
-# Free mouse mode: hjkl glides the cursor, Space clicks, Escape leaves
+# Free mouse mode: hjkl glides the cursor, Space clicks, Enter clicks and leaves, Escape leaves
 [modes.mouse]
 indicator = "Mouse"
 
 [modes.mouse.hotkeys]
+"Enter" = ["action left_click", "idle"]
 "h" = "action move_mouse_relative --dx=-10 --dy=0"
 "j" = "action move_mouse_relative --dx=0 --dy=10"
 "k" = "action move_mouse_relative --dx=0 --dy=-10"
@@ -654,6 +657,7 @@ indicator = "Mouse"
 indicator = "Mouse (fast)"
 
 [modes.mouse_fast.hotkeys]
+"Enter" = ["action left_click", "idle"]
 "h" = "action move_mouse_relative --dx=-45 --dy=0"
 "j" = "action move_mouse_relative --dx=0 --dy=45"
 "k" = "action move_mouse_relative --dx=0 --dy=-45"
