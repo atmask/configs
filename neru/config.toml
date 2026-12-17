@@ -12,7 +12,7 @@
 # See https://github.com/y3owk1n/neru/blob/main/docs/reference/configuration.md#general
 [general]
 excluded_apps = []                          # Bundle IDs, e.g. "com.apple.Terminal"
-passthrough_unbounded_keys = false
+passthrough_unbounded_keys = true          # Unbound Cmd/Ctrl/Alt chords (e.g. Ctrl+Left/Right Spaces) work inside modes
 should_exit_after_passthrough = false
 passthrough_unbounded_keys_blacklist = []
 hide_overlay_in_screen_share = true
